@@ -6,5 +6,3 @@ Segundo commit de prueba.
 Vamos a reeditar el README.
 
 Esta linea es un error y hay que borrarla.
-
-adasdwasd
